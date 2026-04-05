@@ -1,0 +1,2 @@
+-- Optional: truncate and seed from app — or use Node script.
+-- Copy rows from lib/seed-products.ts into INSERTs, or insert via Admin UI.
